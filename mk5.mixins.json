@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.mk5.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

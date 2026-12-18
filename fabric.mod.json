@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mk5",
+  "version": "${version}",
+  "name": "MK5 Client",
+  "description": "MK5 Fabric 1.21.11 HUD, FPS & Players display mod.",
+  "authors": ["MK5"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.mk5.Mk5Client"]
+  },
+  "mixins": ["mk5.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
